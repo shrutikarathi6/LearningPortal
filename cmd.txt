@@ -1,0 +1,8 @@
+npx tsx src/server.ts ---> starts backend
+Remove-Item -Recurse -Force node_modules ---> delete node_modules
+npm install ---> install depedencies
+npm run dev ---> starts frontend
+
+git config --global user.email "shrutika28rathi@gmail.com"
+ git config --global user.name "shrutikarathi6"
+
